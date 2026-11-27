@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealBeacon — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="39 real Black Friday and Cyber Monday deals, each price-checked on 27 November 2026, with an honest verdict on whether each one is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="34" height="34"><path d="M16 3 L27 13 L27 27 L5 27 L5 13 Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M11 27 V17 h10 v10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><circle cx="16" cy="12" r="2.4" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-text"><span class="brand-name">DealBeacon</span><span class="brand-sub">Black Friday 2026 · checked today</span></span>
+    </a>
+    <p class="masthead-tag">Every deal below was found and price-checked by hand on <strong>Friday 27 November 2026</strong>. No inflated “was” prices, no invented products — each card shows its store, its link, when it was checked, and an honest verdict.</p>
+  </div>
+  <div class="stats" id="stats" aria-label="Deal summary"></div>
+</header>
+
+<nav class="controls" aria-label="Search and filter deals">
+  <div class="controls-row">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5 L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="search" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+    </label>
+    <label class="select-wrap">Store
+      <select id="store-filter"></select>
+    </label>
+    <label class="select-wrap">Min. discount
+      <select id="discount-filter">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="select-wrap">Sort by
+      <select id="sort">
+        <option value="discount">Biggest % off</option>
+        <option value="saved">Biggest $ saved</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+    <button id="compare-toggle" class="compare-btn" type="button" aria-expanded="false">Compare stores</button>
+  </div>
+  <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+  <p class="result-count" id="result-count" aria-live="polite"></p>
+</nav>
+
+<main id="app">
+  <section id="compare" class="compare" hidden aria-label="Same product at different stores"></section>
+  <section id="list-view" aria-label="Deals">
+    <div class="grid" id="deal-grid"></div>
+    <p class="empty" id="empty" hidden>No deals match those filters. Try clearing the search or lowering the minimum discount.</p>
+  </section>
+  <section id="detail-view" aria-label="Deal detail" hidden></section>
+</main>
+
+<footer class="method">
+  <h2>How these deals were checked</h2>
+  <p>Every price on this page was read on <strong>Friday 27 November 2026 between 09:00 and 09:30 UTC</strong> (16:00–16:30 WIB) from a deals roundup that named the store, or from the store's own listing. Each deal card names its source. Prices move all day on Black Friday — always check the price at checkout before you buy.</p>
+  <p>Verdicts are the maker's own call: <strong>New low</strong> means a source reports the lowest price ever; <strong>Strong price</strong> means 40%+ off or $200+ saved; <strong>Real deal</strong> means a genuine 20–39% cut; <strong>Modest cut</strong> means a real price cut under 20%, usually on a brand-new model. “Usual price” is the price the source listed as the product's regular price at the check.</p>
+  <p>Store links go to the product's own page at that store where one was verified, otherwise to the store's search for that exact product, which returns the matching listing. DealBeacon is an independent guide: it is not affiliated with Amazon, Walmart, Best Buy, Target, Newegg or B&amp;H, and it copies no store's branding, text or images.</p>
+  <p class="method-foot">DealBeacon · 39 deals · 6 stores · prices checked 27 Nov 2026, 09:15 UTC · Black Friday 27 Nov – Cyber Monday 30 Nov 2026</p>
+</footer>
+</body>
+</html>
